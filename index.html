@@ -157,7 +157,7 @@
             <div class="my-1.5 border-t border-zinc-800"></div>
             <div class="px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-zinc-500">Tools &amp; Knowledge</div>
             <button data-view-target="scholar" type="button" class="more-nav-item w-full text-left rounded-lg px-2.5 py-2 text-xs text-zinc-200 hover:bg-surfaceLight hover:text-sky-300 flex items-center gap-2"><i data-lucide="book-open" class="h-3.5 w-3.5 text-sky-400"></i>Scholar Lab</button>
-            <button data-view-target="solver" type="button" class="more-nav-item w-full text-left rounded-lg px-2.5 py-2 text-xs text-zinc-200 hover:bg-surfaceLight flex items-center gap-2"><i data-lucide="wrench" class="h-3.5 w-3.5 text-amber-400"></i>Problem Solver</button>
+            <button data-view-target="solver" type="button" class="more-nav-item w-full text-left rounded-lg px-2.5 py-2 text-xs text-zinc-200 hover:bg-surfaceLight flex items-center gap-2"><i data-lucide="wrench" class="h-3.5 w-3.5 text-amber-400"></i>Problem-Solving Template Corner</button>
             <button data-view-target="blogs" type="button" class="more-nav-item w-full text-left rounded-lg px-2.5 py-2 text-xs text-zinc-200 hover:bg-surfaceLight flex items-center gap-2"><i data-lucide="newspaper" class="h-3.5 w-3.5 text-rose-400"></i>SEO Blogs</button>
             <button data-view-target="fx" type="button" class="more-nav-item w-full text-left rounded-lg px-2.5 py-2 text-xs text-zinc-200 hover:bg-surfaceLight flex items-center gap-2"><i data-lucide="coins" class="h-3.5 w-3.5 text-emerald-400"></i>FX Rates &amp; API</button>
             <div class="my-1.5 border-t border-zinc-800"></div>
@@ -241,7 +241,7 @@
             <span class="flex items-center gap-2"><i data-lucide="microscope" class="h-4 w-4"></i>Scholar Novelty & Patent Lab</span><span class="rounded bg-obsidian px-1.5 py-0.5 text-[9px] text-gold">PRO</span>
           </button>
           <button data-drawer-nav="solver" class="drawer-nav-btn w-full flex items-center gap-2 rounded-lg bg-surface px-3 py-2 text-left text-zinc-200 hover:bg-surfaceLight">
-            <i data-lucide="wrench" class="h-4 w-4 text-crimson"></i>Real-World Problem Solver
+            <i data-lucide="wrench" class="h-4 w-4 text-crimson"></i>Problem-Solving Template Corner
           </button>
         </div>
       </div>
@@ -440,11 +440,11 @@
     <section id="view-agent" class="view-section hidden mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <div class="mb-5 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-gold">Shifted to Top Front • 24/7 Client Desk</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Gaming AI Orchestrator • 24/7 Player &amp; Esports Desk</span>
           <h2 class="mt-1 text-2xl sm:text-3xl font-black text-white">The IAH Interactive Agent Demo</h2>
         </div>
         <div class="flex items-center gap-2">
-          <span id="nlpLearnedBadge" class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300">Adaptive NLP: 0x</span>
+          <span id="nlpLearnedBadge" class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300">Gaming Sessions: 0</span>
           <button data-view-target="home" class="rounded-lg bg-surfaceLight px-3 py-1.5 text-xs font-semibold text-zinc-300">← Home</button>
         </div>
       </div>
@@ -453,31 +453,38 @@
         <div class="lightning-border lg:col-span-8 rounded-2xl bg-surface p-4 sm:p-5 space-y-4">
           <div class="grid sm:grid-cols-2 gap-2.5">
             <select id="aiModelSelect" class="rounded-lg border border-zinc-700 bg-obsidian px-3 py-2 text-xs text-white">
-              <option value="Gemini 2.5 Pro">Gemini 2.5 Pro</option>
-              <option value="GPT-4o / Codex">GPT-4o / Codex</option>
-              <option value="Grok-3 Reasoner">Grok-3 Reasoner</option>
-              <option value="Chaitanya-Sanskrit-NLP">Chaitanya-Sanskrit-NLP</option>
-              <option value="Llama-3.3 Local">Llama-3.3 Local</option>
+              <option value="IAH GameCoach Pro">IAH GameCoach Pro (Gemini 2.5)</option>
+              <option value="Meta &amp; Frame-Data Engine">Meta &amp; Frame-Data Engine</option>
+              <option value="Tournament Strategy Reasoner">Tournament Strategy Reasoner</option>
+              <option value="Chaitanya-Esports-NLP">Chaitanya-Esports-NLP</option>
+              <option value="Local Arcade Dev Bot">Local Arcade Dev Bot</option>
             </select>
             <select id="aiStrategySelect" class="rounded-lg border border-zinc-700 bg-obsidian px-3 py-2 text-xs text-white">
-              <option value="Flash-Sprint">Flash-Sprint</option>
-              <option value="Adaptive Pareto">Adaptive Pareto</option>
-              <option value="Deep-Forge">Deep-Forge</option>
-              <option value="Recursive Self-Refine">Recursive Self-Refine</option>
+              <option value="Speedrun Flash-Sprint">Speedrun Flash-Sprint</option>
+              <option value="Balanced Ranked Meta">Balanced Ranked Meta</option>
+              <option value="Deep-Forge Buildcraft">Deep-Forge Buildcraft</option>
+              <option value="Recursive Replay Review">Recursive Replay Review</option>
             </select>
           </div>
           <div id="dagPipeline" class="grid grid-cols-5 gap-1.5 text-center text-[10px] font-bold">
-            <div data-node="0" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">1. Intent</div>
-            <div data-node="1" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">2. LLM/ML</div>
-            <div data-node="2" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">3. Data (demo)</div>
-            <div data-node="3" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">4. Verify</div>
+            <div data-node="0" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">1. Game Intent</div>
+            <div data-node="1" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">2. Meta/AI</div>
+            <div data-node="2" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">3. Loadout</div>
+            <div data-node="3" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">4. Balance</div>
             <div data-node="4" class="dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400">5. Adapt</div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <button type="button" data-agent-prompt="Give me a daily FPS aim and sensitivity warmup routine" class="agent-quick-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-crimson hover:text-white transition">FPS Aim Warmup</button>
+            <button type="button" data-agent-prompt="How do I fix ping spikes, packet loss, and low FPS stutter?" class="agent-quick-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-gold hover:text-white transition">Lag &amp; FPS Fix</button>
+            <button type="button" data-agent-prompt="Plan a 16-team esports tournament bracket and scrim schedule" class="agent-quick-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-sky-400 hover:text-white transition">Tournament Bracket</button>
+            <button type="button" data-agent-prompt="Suggest a fun HTML5 browser game idea with core loop" class="agent-quick-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-emerald-400 hover:text-white transition">Browser Game Idea</button>
           </div>
 
           <div id="aiChatLog" class="h-64 space-y-2.5 overflow-y-auto rounded-xl border border-zinc-800 bg-obsidian p-3.5 text-xs">
             <div class="rounded-lg bg-surface p-3 text-zinc-200">
-              <div class="mb-1 text-[10px] font-bold text-gold">The IAH workflow preview</div>
-              Namaste! This chat demonstrates a local workflow animation only; it does not call an AI model. Use the quiz and research links to explore the other previews.
+              <div class="mb-1 text-[10px] font-bold text-gold">The IAH Gaming Agent Preview</div>
+              Namaste Player! Ask about <strong>ranked strategy, aim training, lag/FPS tuning, tournament brackets, or HTML5 game design</strong>. This runs a local gaming workflow engine &mdash; no external AI API is called.
             </div>
           </div>
 
@@ -494,7 +501,7 @@
           <div id="sensorStatusBox" class="hidden rounded-lg border border-zinc-700 bg-obsidian p-2.5 text-xs text-zinc-300"></div>
 
           <form id="aiChatForm" class="flex gap-2">
-            <input id="aiChatInput" type="text" placeholder="Try the local workflow demo..." class="flex-1 rounded-lg border border-zinc-700 bg-obsidian px-3.5 py-2.5 text-sm text-white focus:border-crimson focus:outline-none" />
+            <input id="aiChatInput" type="text" placeholder="Ask about esports tactics, aim, FPS lag, or browser game dev..." class="flex-1 rounded-lg border border-zinc-700 bg-obsidian px-3.5 py-2.5 text-sm text-white focus:border-crimson focus:outline-none" />
             <button type="submit" class="rounded-lg bg-crimson px-5 py-2.5 text-sm font-bold text-white hover:bg-crimsonDark">Send</button>
           </form>
         </div>
@@ -505,13 +512,13 @@
               <span>Private Cloud Vault</span>
               <span id="vaultCountBadge" class="text-[10px] text-gold">0 files</span>
             </div>
-            <p class="mt-1 text-[11px] text-zinc-400">Files upload to your private account storage when cloud services are configured. Uploads are not compressed.</p>
+            <p class="mt-1 text-[11px] text-zinc-400">Store replay clips, scrim VOD notes, and game assets privately when cloud services are configured. Uploads are not compressed.</p>
             <div id="vaultFileList" class="mt-3 space-y-1.5 text-[11px] text-zinc-400">No files uploaded yet.</div>
           </div>
           <div class="rounded-2xl border border-zinc-800 bg-surface p-4 text-xs space-y-1.5">
-            <div class="font-bold text-gold">Service Status</div>
-            <div class="flex justify-between"><span class="text-zinc-400">AI responses</span><span class="text-amber-300">Local demo</span></div>
-            <div class="flex justify-between"><span class="text-zinc-400">Database & storage</span><span id="cloudServiceStatus" class="text-amber-300">Not configured</span></div>
+            <div class="font-bold text-gold">Gaming Service Status</div>
+            <div class="flex justify-between"><span class="text-zinc-400">Gaming agent engine</span><span class="text-emerald-400 font-semibold">Local gaming demo</span></div>
+            <div class="flex justify-between"><span class="text-zinc-400">Database &amp; storage</span><span id="cloudServiceStatus" class="text-amber-300">Not configured</span></div>
             <div class="flex justify-between"><span class="text-zinc-400">Leaderboard</span><span class="text-amber-300">This browser only</span></div>
           </div>
         </div>
@@ -561,24 +568,30 @@
 
     <!-- VIEW: PROBLEM SOLVER -->
     <section id="view-solver" class="view-section hidden mx-auto max-w-4xl px-4 py-10 sm:px-6">
-      <div class="mb-5 flex items-end justify-between">
+      <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-gold">Real-World Execution</span>
-          <h2 class="mt-1 text-2xl sm:text-3xl font-black text-white">Problem-Solving Template</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Gaming &amp; Esports Execution</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-black text-white">Problem-Solving Template Corner</h2>
         </div>
         <button data-view-target="home" class="rounded-lg bg-surfaceLight px-3 py-1.5 text-xs font-semibold text-zinc-300">← Home</button>
       </div>
       <div class="lightning-border rounded-2xl bg-surface p-5 space-y-3">
+        <div class="flex flex-wrap gap-1.5 text-[11px]">
+          <button type="button" data-solver-domain="Esports Tournament &amp; Bracket Operations" data-solver-text="Our 16-team weekend tournament is falling 45 minutes behind schedule between lobby matches." class="solver-preset-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-crimson hover:text-white transition">Tournament Delay</button>
+          <button type="button" data-solver-domain="Competitive Gameplay, Aim &amp; Meta Optimization" data-solver-text="My squad loses late-game rotations and mid-range gunfights in ranked matches." class="solver-preset-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-gold hover:text-white transition">Ranked Loss Streak</button>
+          <button type="button" data-solver-domain="Game Dev, HTML5 Arcade &amp; Performance Tuning" data-solver-text="My HTML5 canvas game drops below 30 FPS on mobile devices when particles spawn." class="solver-preset-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-sky-400 hover:text-white transition">Mobile FPS Drop</button>
+          <button type="button" data-solver-domain="Anti-Cheat, Fair Play &amp; Player Safety" data-solver-text="Players report smurf accounts and toxic voice chat in public lobbies." class="solver-preset-btn rounded-full border border-zinc-700 bg-obsidian px-2.5 py-1 text-zinc-300 hover:border-emerald-400 hover:text-white transition">Fair Play &amp; Toxicity</button>
+        </div>
         <select id="solverDomain" class="w-full rounded-lg border border-zinc-700 bg-obsidian px-3 py-2 text-sm text-white">
-          <option>Software, Database & Cloud Storage</option>
-          <option>SEO Marketing & 1500-Word Content Strategy</option>
-          <option>Gaming & Esports Community Growth</option>
-          <option>Compliance, Privacy & Cyber Hygiene</option>
-          <option>3D Prototyping & Robotics Design</option>
+          <option>Esports Tournament &amp; Bracket Operations</option>
+          <option>Competitive Gameplay, Aim &amp; Meta Optimization</option>
+          <option>Game Dev, HTML5 Arcade &amp; Performance Tuning</option>
+          <option>Gaming Community Growth &amp; Creator Streaming</option>
+          <option>Anti-Cheat, Fair Play &amp; Player Safety</option>
         </select>
-        <textarea id="solverProblemInput" rows="4" placeholder="Describe your real-world problem..." class="w-full rounded-lg border border-zinc-700 bg-obsidian p-3 text-sm text-white"></textarea>
-        <button id="runSolverBtn" type="button" class="w-full rounded-lg bg-crimson py-2.5 text-sm font-bold text-white hover:bg-crimsonDark">Generate Action Blueprint</button>
-        <div id="solverOutputBox" class="rounded-xl border border-zinc-800 bg-obsidian p-4 text-xs text-zinc-300 space-y-2">Ready to analyze your challenge.</div>
+        <textarea id="solverProblemInput" rows="4" placeholder="Describe your gaming, esports, or game-dev challenge..." class="w-full rounded-lg border border-zinc-700 bg-obsidian p-3 text-sm text-white focus:border-crimson focus:outline-none"></textarea>
+        <button id="runSolverBtn" type="button" class="w-full rounded-lg bg-crimson py-2.5 text-sm font-bold text-white hover:bg-crimsonDark transition">Generate Gaming Action Blueprint</button>
+        <div id="solverOutputBox" class="rounded-xl border border-zinc-800 bg-obsidian p-4 text-xs text-zinc-300 space-y-2">Ready to analyze your gaming or esports challenge. Pick a template above or type your own.</div>
       </div>
     </section>
 
@@ -991,44 +1004,54 @@
 
     <!-- VIEW: ENTERPRISE -->
     <section id="view-enterprise" class="view-section hidden mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <div class="mb-5 flex items-end justify-between">
-        <div><span class="text-xs font-bold uppercase tracking-widest text-gold">Organizational Blueprint (PDF Spec)</span><h2 class="mt-1 text-2xl sm:text-3xl font-black text-white">Enterprise & 330-Role Ecosystem</h2></div>
+      <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Gaming Studio &amp; Esports Org Blueprint (PDF Spec)</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-black text-white">Enterprise &amp; 330-Role Ecosystem</h2>
+        </div>
         <button data-view-target="home" class="rounded-lg bg-surfaceLight px-3 py-1.5 text-xs font-semibold text-zinc-300">← Home</button>
       </div>
       <div class="grid gap-5 md:grid-cols-2">
         <div class="rounded-2xl border border-zinc-800 bg-surface p-5 space-y-3 text-xs">
-          <div class="text-[11px] text-amber-300">Illustrative planning figures only; not verified staffing or financial data.</div>
+          <div class="text-[11px] text-amber-300">Illustrative gaming studio &amp; esports staffing figures only; not verified financial data.</div>
           <div class="grid grid-cols-3 gap-2 text-center">
-            <div class="rounded-lg bg-obsidian p-3"><div class="text-xl font-black text-white">330</div><div class="text-[10px] text-zinc-400">Roles</div></div>
+            <div class="rounded-lg bg-obsidian p-3"><div class="text-xl font-black text-white">330</div><div class="text-[10px] text-zinc-400">Gaming Roles</div></div>
             <div class="rounded-lg bg-obsidian p-3"><div class="text-xl font-black text-emerald-400">₹2.26Cr</div><div class="text-[10px] text-zinc-400">Monthly</div></div>
             <div class="rounded-lg bg-obsidian p-3"><div class="text-xl font-black text-gold">₹27.12Cr</div><div class="text-[10px] text-zinc-400">Annual</div></div>
           </div>
           <div class="space-y-1.5">
-            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>HR / Finance / Data / R&D / Brainstorm</span><span>39 each (₹23L)</span></div>
-            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>CEO Dept (3 Head)</span><span>₹3L</span></div>
-            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Shareholders & Meeting Heads</span><span>13 each (₹13L)</span></div>
-            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>CCTV (5), Transport (13), Emergency (13)</span><span>₹22L</span></div>
-            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Interior (13+), Cleaning (20+2), Extra (3)</span><span>₹35L</span></div>
+            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Game Dev / AI / QA / Data / Esports Ops</span><span>39 each (₹23L)</span></div>
+            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Studio CEO &amp; Creative Heads (3 Head)</span><span>₹3L</span></div>
+            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>League Commissioners &amp; Tournament Leads</span><span>13 each (₹13L)</span></div>
+            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Broadcast CCTV (5), LAN Logistics (13), Tech Desk (13)</span><span>₹22L</span></div>
+            <div class="flex justify-between rounded bg-obsidian px-3 py-1.5"><span>Arena Stage (13+), Ops Support (20+2), Reserve (3)</span><span>₹35L</span></div>
           </div>
-          <button id="autoCreditPayrollBtn" type="button" class="w-full rounded-lg bg-emerald-700 py-2 font-bold text-white hover:bg-emerald-600">Simulate AI Payroll & GST Check</button>
+          <button id="autoCreditPayrollBtn" type="button" class="w-full rounded-lg bg-emerald-700 py-2 font-bold text-white hover:bg-emerald-600 transition">Simulate Esports Payroll &amp; GST Check</button>
         </div>
         <div class="space-y-4">
           <div class="rounded-2xl border border-zinc-800 bg-surface p-5 space-y-2.5 text-xs">
-            <div class="font-bold text-white text-sm">Placements Virtual Interview (5–25m)</div>
+            <div class="font-bold text-white text-sm">Esports Tryout &amp; Studio Interview (5–25m)</div>
+            <select id="interviewRoleSelect" class="w-full rounded bg-obsidian border border-zinc-700 px-3 py-2 text-white text-xs">
+              <option>Pro Roster Player / IGL</option>
+              <option>Gameplay &amp; HTML5 Canvas Developer</option>
+              <option>Tournament Admin &amp; Broadcast Caster</option>
+              <option>QA Playtester &amp; Anti-Cheat Analyst</option>
+              <option>Gaming Community &amp; Creator Manager</option>
+            </select>
             <div class="flex gap-2">
               <select id="interviewDuration" class="flex-1 rounded bg-obsidian border border-zinc-700 px-3 py-2 text-white"><option value="5">5 Minutes</option><option value="10">10 Minutes</option><option value="15" selected>15 Minutes</option><option value="20">20 Minutes</option><option value="25">25 Minutes</option></select>
-              <button id="startInterviewBtn" type="button" class="rounded bg-crimson px-4 py-2 font-bold text-white">Start</button>
+              <button id="startInterviewBtn" type="button" class="rounded bg-crimson px-4 py-2 font-bold text-white hover:bg-crimsonDark transition">Start</button>
             </div>
             <div class="flex items-center justify-between rounded bg-obsidian px-3 py-2.5"><span class="text-zinc-400">Session Clock:</span><span id="interviewTimerDisplay" class="font-mono text-base font-bold text-gold">15:00</span></div>
             <label class="flex items-center gap-2 text-zinc-300 cursor-pointer"><input id="interviewSelectTick" type="checkbox" class="accent-crimson" /><span>Mark Candidate Selected (local preview)</span></label>
           </div>
           <div class="rounded-2xl border border-zinc-800 bg-surface p-5 text-xs space-y-2">
-            <div class="font-bold text-white">Social Creator Desk Bridges</div>
+            <div class="font-bold text-white">Esports Creator &amp; Broadcast Desk Bridges</div>
             <div class="grid grid-cols-2 gap-2">
-              <button data-social="YouTube Studio (@iahinfinityiah)" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson">YouTube Creator</button>
-              <button data-social="Instagram Hub" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson">Instagram</button>
-              <button data-social="Facebook Page" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson">Facebook</button>
-              <button data-social="X / Twitter Desk" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson">X / Twitter</button>
+              <button data-social="YouTube Studio (@iahinfinityiah)" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson transition">YouTube Gaming</button>
+              <button data-social="Instagram Esports Hub" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson transition">Instagram</button>
+              <button data-social="Facebook Gaming Page" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson transition">Facebook</button>
+              <button data-social="X / Twitter Esports Desk" class="social-login-btn rounded bg-obsidian border border-zinc-700 py-2 hover:border-crimson transition">X / Twitter</button>
             </div>
             <div id="socialLoginStatus" class="hidden text-[11px] text-emerald-400"></div>
           </div>
@@ -1132,60 +1155,72 @@
             <p class="text-zinc-300 leading-relaxed">Founder &amp; Chief Architect at <strong>CHAVPK Ventures &amp; Affiliated Ecosystems</strong> (2025&ndash;Present). Ships <strong>100+ interactive browser games</strong> natively under <em>The IAH Creations</em>, operates dual esports/gaming web apps (<strong>CHAVPK Esports</strong> and <strong>The IAH Esports</strong>), and builds multi-agent AI platforms with Firebase realtime cloud backends and multi-rail checkout.</p>
           </div>
 
-          <!-- Flagship Gaming Projects with Clickable Site Buttons (Points 27 & 28) -->
+          <!-- Flagship Gaming & Business Ventures with Separate Clickable New-Tab Buttons -->
           <div class="rounded-2xl border border-zinc-800 bg-surface p-5 space-y-3 text-xs">
             <h4 class="font-bold text-crimson uppercase tracking-wider">Flagship Gaming &amp; Venture Projects</h4>
             <div class="grid sm:grid-cols-2 gap-3">
-              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2">
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
                 <div>
-                  <div class="font-black text-white">The IAH Creations</div>
-                  <p class="text-[11px] text-zinc-400 mt-0.5">100+ interactive browser games built natively with HTML/CSS/JS &amp; AI.</p>
+                  <div class="font-black text-white">CHAVPK Esports</div>
+                  <p class="text-[11px] text-zinc-400 mt-0.5">Competitive esports arena, tournaments, leaderboards &amp; player community hub.</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                  <button data-view-target="arcade" type="button" class="rounded bg-crimson px-2.5 py-1 text-[10px] font-bold text-white hover:bg-crimsonDark">Open Games Hub →</button>
-                  <a href="https://www.youtube.com/@iahinfinityiah" target="_blank" rel="noopener noreferrer" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-rose-400">YouTube</a>
+                  <a href="https://chavpk-esports-app.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-crimson px-2.5 py-1 text-[10px] font-bold text-white hover:bg-crimsonDark transition">Open CHAVPK Esports ↗</a>
                 </div>
               </div>
 
-              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2">
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
                 <div>
-                  <div class="font-black text-white">The IAH Esports &amp; CHAVPK Esports</div>
-                  <p class="text-[11px] text-zinc-400 mt-0.5">Competitive esports web apps with tournament hubs, 3D globe &amp; meme studio.</p>
+                  <div class="font-black text-white">The IAH Esports</div>
+                  <p class="text-[11px] text-zinc-400 mt-0.5">Flagship esports web app with competitive hubs, 3D globe &amp; meme studio.</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                  <a href="https://the-iah-esports-app.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-sky-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-sky-500">Open Esports App ↗</a>
+                  <a href="https://the-iah-esports-app.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-sky-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-sky-500 transition">Open The IAH Esports ↗</a>
                 </div>
               </div>
 
-              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2">
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
                 <div>
                   <div class="font-black text-white">CHAVPK Ventures</div>
                   <p class="text-[11px] text-zinc-400 mt-0.5">Deep-tech venture portal with AI, simulated 3D quantum interfaces &amp; digital identity.</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                  <a href="https://sites.google.com/view/infinityaggarwalharshul/home" target="_blank" rel="noopener noreferrer" class="rounded bg-gold px-2.5 py-1 text-[10px] font-bold text-obsidian hover:bg-goldSoft">Official Portal ↗</a>
-                  <a href="https://github.com/infinity-aggarwalharshul" target="_blank" rel="noopener noreferrer" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-gold">GitHub ↗</a>
+                  <a href="https://the-chitraharshavpk-ventures-pvt-ltd-website.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-gold px-2.5 py-1 text-[10px] font-bold text-obsidian hover:bg-goldSoft transition">Open CHAVPK Ventures ↗</a>
+                  <a href="https://github.com/infinity-aggarwalharshul" target="_blank" rel="noopener noreferrer" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-gold transition">GitHub ↗</a>
                 </div>
               </div>
 
-              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2">
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
                 <div>
-                  <div class="font-black text-white">The CHAVPK Sells</div>
-                  <p class="text-[11px] text-zinc-400 mt-0.5">Regionalized freemium commercial platform with AI virtual try-ons &amp; India/US/UK tiers.</p>
+                  <div class="font-black text-white">CHAVPK Chaitanya (चैतन्य AI)</div>
+                  <p class="text-[11px] text-zinc-400 mt-0.5">5-node multi-agent orchestrator, 14-view SPA, 10+ UI languages &amp; multi-rail checkout.</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                  <button data-view-target="freemium" type="button" class="rounded bg-emerald-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-emerald-500">Explore Tiers →</button>
-                  <a href="https://sites.google.com/view/infinityaggarwalharshul/home" target="_blank" rel="noopener noreferrer" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-emerald-400">Portal ↗</a>
+                  <a href="https://the-chavpk-chaitanya-ai-app.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-indigo-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-indigo-500 transition">Open CHAVPK Chaitanya ↗</a>
+                  <button data-view-target="agent" type="button" class="rounded border border-crimson/50 bg-crimson/15 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-crimson transition">Launch AI Lab →</button>
                 </div>
               </div>
 
-              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2 sm:col-span-2">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <div class="font-black text-white">CHAVPK Chaitanya (चैतन्य AI) &mdash; v5+</div>
-                    <p class="text-[11px] text-zinc-400 mt-0.5">5-node multi-agent orchestrator, 14-view SPA, 10+ UI languages, 13+ voice locales &amp; multi-rail checkout.</p>
-                  </div>
-                  <button data-view-target="agent" type="button" class="rounded bg-crimson/20 border border-crimson/50 px-3 py-1.5 text-[11px] font-bold text-white hover:bg-crimson">Launch AI Lab →</button>
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
+                <div>
+                  <div class="font-black text-white">The CHAVPK Sells</div>
+                  <p class="text-[11px] text-zinc-400 mt-0.5">Fashions, home decor &amp; goods commercial platform with AI try-ons &amp; regional tiers.</p>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <a href="https://the-chitrasells-fashions-home-decor-goods.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-emerald-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-emerald-500 transition">Open The CHAVPK Sells ↗</a>
+                  <button data-view-target="freemium" type="button" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-emerald-400 transition">Explore Tiers →</button>
+                </div>
+              </div>
+
+              <div class="rounded-xl border border-zinc-800 bg-obsidian p-3.5 flex flex-col justify-between gap-2.5">
+                <div>
+                  <div class="font-black text-white">The IAH Creations</div>
+                  <p class="text-[11px] text-zinc-400 mt-0.5">100+ interactive browser games built natively with HTML/CSS/JS &amp; AI.</p>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <a href="https://the-iah-creations.pages.dev/" target="_blank" rel="noopener noreferrer" class="rounded bg-rose-600 px-2.5 py-1 text-[10px] font-bold text-white hover:bg-rose-500 transition">Open The IAH Creations ↗</a>
+                  <button data-view-target="arcade" type="button" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-crimson transition">Games Hub →</button>
+                  <a href="https://www.youtube.com/@iahinfinityiah" target="_blank" rel="noopener noreferrer" class="rounded border border-zinc-700 px-2.5 py-1 text-[10px] font-bold text-zinc-200 hover:border-rose-400 transition">YouTube ↗</a>
                 </div>
               </div>
             </div>
@@ -1479,6 +1514,9 @@
           if (projectUrl.protocol !== 'https:' && !(isLocalProject && projectUrl.protocol === 'http:')) {
             throw new Error('Use HTTPS for the Firebase project URL.');
           }
+          if (typeof window.firebase.createClient !== 'function') {
+            throw new Error('Loaded Firebase compat SDK does not expose createClient(); configure Firebase Auth/Firestore/Storage or a compatible client adapter.');
+          }
           firebaseClient = window.firebase.createClient(cloudConfig.firebaseUrl, cloudConfig.firebaseAnonKey, {
             auth: { storage: window.sessionStorage }
           });
@@ -1714,7 +1752,7 @@
 
     // AI Agent
     let nlpCount = Math.max(0, Number(safeStorage.get('iah_nlp_count', 0)) || 0), vaultFiles = [];
-    const updateNlp = () => document.getElementById('nlpLearnedBadge').textContent = `Demo interactions: ${nlpCount}`;
+    const updateNlp = () => document.getElementById('nlpLearnedBadge').textContent = `Gaming Sessions: ${nlpCount}`;
     function renderVault() {
       document.getElementById('vaultCountBadge').textContent = `${vaultFiles.length} files`;
       document.getElementById('vaultFileList').innerHTML = vaultFiles.length
@@ -1772,17 +1810,58 @@
         showToast('Cloud file action failed. Check your connection and permissions.');
       }
     });
+    let dagTimer = null;
     function runDag(cb) {
-      const nodes = document.querySelectorAll('.dag-node'); nodes.forEach(n => n.className = 'dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400');
-      let s = 0; const t = setInterval(() => { if (s > 0) nodes[s-1].className = 'dag-node rounded-lg bg-emerald-600/40 p-2 text-emerald-200'; if (s < nodes.length) { nodes[s].className = 'dag-node rounded-lg bg-crimson p-2 text-white'; s++; } else { clearInterval(t); cb(); } }, 150);
+      clearInterval(dagTimer);
+      const nodes = document.querySelectorAll('.dag-node');
+      nodes.forEach(n => n.className = 'dag-node rounded-lg bg-zinc-800 p-2 text-zinc-400');
+      let s = 0;
+      dagTimer = setInterval(() => {
+        if (s > 0 && nodes[s-1]) nodes[s-1].className = 'dag-node rounded-lg bg-emerald-600/40 p-2 text-emerald-200';
+        if (s < nodes.length) {
+          nodes[s].className = 'dag-node rounded-lg bg-crimson p-2 text-white';
+          s++;
+        } else {
+          clearInterval(dagTimer);
+          dagTimer = null;
+          cb();
+        }
+      }, 150);
     }
+    function buildGamingAgentReply(query, strat) {
+      const q = query.toLowerCase();
+      if (/aim|sens|fps|crosshair|flick|track|warmup|ranked/.test(q)) {
+        return `<strong>Aim &amp; Ranked Plan (${escapeHtml(strat)}):</strong> Start with 5 min micro-flick drills, 5 min smooth tracking, and 2 deathmatch warmups at a consistent eDPI. Record 1 death per match and fix positioning before raw aim.`;
+      }
+      if (/lag|ping|latency|packet|stutter|drop|hz|thermal/.test(q)) {
+        return `<strong>Performance &amp; Network Fix (${escapeHtml(strat)}):</strong> Switch to wired Ethernet/5GHz Wi-Fi, cap frame rate 3 FPS below refresh rate, close background overlays, and check packet loss spikes in the nearest regional server.`;
+      }
+      if (/tournament|bracket|scrim|team|igl|roster|league|esports/.test(q)) {
+        return `<strong>Esports Operations (${escapeHtml(strat)}):</strong> Use a 16-team double-elimination bracket with 10-min lobby check-in buffers, backup map referees, and clear tie-breaker rules (points &rarr; kills &rarr; head-to-head).`;
+      }
+      if (/html5|canvas|game dev|arcade|browser game|idea|level|unity|godot/.test(q)) {
+        return `<strong>Browser Game Blueprint (${escapeHtml(strat)}):</strong> Build a tight 30-second core loop (input &rarr; risk/reward &rarr; instant restart) using <code>requestAnimationFrame</code>, object pooling for particles, and touch-friendly controls for mobile play.`;
+      }
+      if (/mahasabha|quiz|trivia|score|leaderboard/.test(q)) {
+        return `<strong>Krida Mahasabha Tip:</strong> Head to the <strong>Mahasabha</strong> tab for 15-tier gaming &amp; knowledge quizzes, or jump into the <strong>Games Hub</strong> to climb this browser's leaderboard.`;
+      }
+      return `<strong>Gaming Workflow Guidance (${escapeHtml(strat)}):</strong> Define your exact match/build goal, isolate one bottleneck (mechanics, frame pacing, comms, or bracket rules), test one adjustment over 5 matches, and track the result. <em>(Local gaming preview &mdash; no external AI API called.)</em>`;
+    }
+    document.querySelectorAll('.agent-quick-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const inp = document.getElementById('aiChatInput');
+        inp.value = btn.dataset.agentPrompt || '';
+        document.getElementById('aiChatForm').dispatchEvent(new Event('submit', { cancelable: true }));
+      });
+    });
     document.getElementById('aiChatForm').addEventListener('submit', e => {
       e.preventDefault(); const inp = document.getElementById('aiChatInput'), txt = inp.value.trim(); if (!txt) return; inp.value = '';
       const log = document.getElementById('aiChatLog'); log.innerHTML += `<div class="ml-6 rounded-lg bg-crimson/20 border border-crimson/40 p-2.5 text-white">${escapeHtml(txt)}</div>`; log.scrollTop = log.scrollHeight;
       const model = document.getElementById('aiModelSelect').value, strat = document.getElementById('aiStrategySelect').value;
       runDag(() => {
         nlpCount++; safeStorage.set('iah_nlp_count', nlpCount); updateNlp();
-        log.innerHTML += `<div class="mr-4 rounded-lg bg-surface p-2.5 text-zinc-200"><div class="mb-1 text-[10px] font-bold text-gold">${escapeHtml(model)} • ${escapeHtml(strat)}</div>Local demo response only; no AI model or database was called. Try the <strong>Mahasabha</strong> for trivia!</div>`;
+        const reply = buildGamingAgentReply(txt, strat);
+        log.innerHTML += `<div class="mr-4 rounded-lg bg-surface p-2.5 text-zinc-200"><div class="mb-1 text-[10px] font-bold text-gold">${escapeHtml(model)} • ${escapeHtml(strat)}</div>${reply}</div>`;
         log.scrollTop = log.scrollHeight;
       });
     });
@@ -1828,16 +1907,57 @@
     document.getElementById('aiMicBtn').addEventListener('click', () => {
       const sb = document.getElementById('sensorStatusBox'); sb.classList.remove('hidden');
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) { sb.textContent = 'Voice input demo ready — try asking about patent novelty!'; return; }
+      if (!SR) { sb.textContent = 'Voice input demo ready — try asking about esports strategy or game design!'; return; }
       try { const r = new SR(); r.lang = 'en-IN'; sb.textContent = 'Listening...'; r.onresult = ev => { document.getElementById('aiChatInput').value = ev.results[0][0].transcript; sb.textContent = 'Voice captured.'; }; r.onerror = () => sb.textContent = 'Microphone unavailable.'; r.start(); } catch { sb.textContent = 'Microphone unavailable.'; }
     });
     document.getElementById('aiCamBtn').addEventListener('click', () => { const sb = document.getElementById('sensorStatusBox'); sb.textContent = 'Camera analysis is not connected. No camera was accessed.'; sb.classList.remove('hidden'); });
     document.getElementById('aiGpsBtn').addEventListener('click', () => { const sb = document.getElementById('sensorStatusBox'); sb.textContent = 'Location services are not connected. No location was accessed.'; sb.classList.remove('hidden'); });
 
     // Solver, FX, Freemium, Enterprise, Security
+    const gamingSolverBlueprints = {
+      'Esports Tournament & Bracket Operations': [
+        'Lock lobby check-in 10 min before each round with auto-DQ timers for no-shows.',
+        'Assign dedicated match referees and maintain a backup server region per group.',
+        'Track round turnaround time, dispute count, and stream uptime across the bracket.'
+      ],
+      'Competitive Gameplay, Aim & Meta Optimization': [
+        'Review your last 3 replays to tag the #1 cause of deaths (aim, positioning, or comms).',
+        'Run a focused 15-min mechanical warmup and standardize callouts with your squad.',
+        'Measure win rate, damage-per-round, and late-game survival across your next 10 matches.'
+      ],
+      'Game Dev, HTML5 Arcade & Performance Tuning': [
+        'Profile frame time in DevTools to isolate draw-call spikes, allocations, or heavy physics.',
+        'Use object pooling for particles/projectiles, cap DPR on mobile, and batch canvas draws.',
+        'Target a steady 60 FPS on desktop and 45+ FPS on mid-range mobile devices.'
+      ],
+      'Gaming Community Growth & Creator Streaming': [
+        'Publish short 30–60s highlight clips from tournaments with clear hook titles.',
+        'Host weekly custom-room scrims and reward top leaderboard players with badges/roles.',
+        'Track returning player rate, clip share ratio, and Discord/lobby fill speed.'
+      ],
+      'Anti-Cheat, Fair Play & Player Safety': [
+        'Enable account verification, rate limits, and automated profanity/spam moderation.',
+        'Add one-click in-lobby reporting with replay timestamp logging for rapid review.',
+        'Measure report resolution time, repeat-offender rate, and player satisfaction.'
+      ]
+    };
+    document.querySelectorAll('.solver-preset-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('solverDomain').value = btn.dataset.solverDomain;
+        document.getElementById('solverProblemInput').value = btn.dataset.solverText;
+        document.getElementById('runSolverBtn').click();
+      });
+    });
     document.getElementById('runSolverBtn').addEventListener('click', () => {
-      const d = document.getElementById('solverDomain').value, p = document.getElementById('solverProblemInput').value.trim() || 'Scale an AI product globally';
-      document.getElementById('solverOutputBox').innerHTML = `<div class="font-bold text-emerald-400">Demo blueprint • ${escapeHtml(d)}</div><p><strong>Challenge:</strong> ${escapeHtml(p)}</p><p><strong>Execution:</strong> Break the challenge into steps, validate assumptions, and review security and deployment requirements.</p><p class="text-amber-300">This is a local template, not AI-generated advice.</p>`;
+      const d = document.getElementById('solverDomain').value;
+      const p = document.getElementById('solverProblemInput').value.trim() || 'Optimize our esports squad performance and browser game experience';
+      const steps = gamingSolverBlueprints[d] || [
+        'Define the exact gameplay or tournament bottleneck clearly.',
+        'Test one targeted fix across 5 matches or playtest runs.',
+        'Track measurable performance and player feedback before scaling.'
+      ];
+      const listHtml = steps.map((s, idx) => `<li><strong class="text-white">Step ${idx + 1}:</strong> ${escapeHtml(s)}</li>`).join('');
+      document.getElementById('solverOutputBox').innerHTML = `<div class="font-bold text-emerald-400">Problem-Solving Template Corner • ${escapeHtml(d)}</div><p><strong>Challenge:</strong> ${escapeHtml(p)}</p><ol class="list-decimal list-inside space-y-1 text-zinc-200 pt-1">${listHtml}</ol><p class="text-amber-300 pt-1">Local gaming template preview — no external AI API called.</p>`;
     });
 
     let fxRates = { USD: 1, INR: 84.5, EUR: 0.92, GBP: 0.79, JPY: 154.0, AED: 3.67, SGD: 1.34, AUD: 1.53, CAD: 1.40, CHC: 10.0, BTC: 0.000011, ETH: 0.00031 };
@@ -1877,12 +1997,12 @@
     }
     document.getElementById('payUpiBtn').addEventListener('click', () => completePayment('VPK Pay UPI'));
     document.getElementById('payCryptoBtn').addEventListener('click', () => completePayment('CHC / Chaitanya L2'));
-    document.getElementById('autoCreditPayrollBtn').addEventListener('click', () => { playShankhSound(); showToast('Simulated payroll verified (330 planned roles).'); });
+    document.getElementById('autoCreditPayrollBtn').addEventListener('click', () => { playShankhSound(); showToast('Simulated esports payroll & GST verified (330 gaming roles).'); });
     let ivTimer = null;
     document.getElementById('startInterviewBtn').addEventListener('click', () => {
       clearInterval(ivTimer); let s = Number(document.getElementById('interviewDuration').value) * 60;
       const d = document.getElementById('interviewTimerDisplay'), fmt = x => `${String(Math.floor(x/60)).padStart(2,'0')}:${String(x%60).padStart(2,'0')}`;
-      d.textContent = fmt(s); ivTimer = setInterval(() => { s--; if (s <= 0) { clearInterval(ivTimer); d.textContent = '00:00'; playTone(800, 0.3); } else d.textContent = fmt(s); }, 1000);
+      const role = (document.getElementById('interviewRoleSelect') || {}).value || 'Gaming Candidate'; showToast(`Started ${role} session`); d.textContent = fmt(s); ivTimer = setInterval(() => { s--; if (s <= 0) { clearInterval(ivTimer); d.textContent = '00:00'; playTone(800, 0.3); showToast(`${role} interview time completed!`); } else d.textContent = fmt(s); }, 1000);
     });
     document.querySelectorAll('.social-login-btn').forEach(btn => btn.addEventListener('click', () => { const b = document.getElementById('socialLoginStatus'); b.textContent = `Preview only: ${btn.dataset.social} sign-in is not connected.`; b.classList.remove('hidden'); }));
     document.getElementById('runSecurityScanBtn').addEventListener('click', () => {
